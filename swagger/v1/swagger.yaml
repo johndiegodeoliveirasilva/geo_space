@@ -1,0 +1,19 @@
+---
+openapi: 3.0.1
+info:
+  title: API V1
+  version: v1
+paths:
+  "/health":
+    get:
+      summary: Verifica se a API está viva
+      tags:
+      - Health
+      responses:
+        '200':
+          description: API está no ar
+servers:
+- url: https://{defaultHost}
+  variables:
+    defaultHost:
+      default: www.example.com
