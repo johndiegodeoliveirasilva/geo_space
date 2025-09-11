@@ -80,4 +80,4 @@ jobs:
           RAILS_ENV: test
           DATABASE_URL: postgres://postgres:password@localhost:5432/geo_space_test
         run: |
-          bin/rspec
+          bundle exec rspec
