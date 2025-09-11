@@ -8,6 +8,7 @@ RUN apt-get update -qq && apt-get install -y \
     nodejs \
     postgresql-client \
     libxml2-dev \
+    git \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
