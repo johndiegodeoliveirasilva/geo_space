@@ -42,7 +42,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
 
   gem "brakeman", require: false
-  gem "dotenv-rails", "~> 2.1", ">= 2.1.1"
+  gem "dotenv-rails", "~> 3.1"
   gem "factory_bot_rails", "~> 6.5", ">= 6.5.1"
   gem "faker", "~> 3.5", ">= 3.5.2"
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
