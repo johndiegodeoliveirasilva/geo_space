@@ -16,6 +16,7 @@ services:
     command: bash -c "./entrypoint.sh"
     volumes:
       - .:/app
+    user: "${USER_ID}:${GROUP_ID}"
     ports:
       - "3000:3000"
     depends_on:
