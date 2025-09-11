@@ -74,7 +74,7 @@ jobs:
           DATABASE_URL: postgres://postgres:password@localhost:5432/geo_space_test
         run: |
           bin/rails db:create
-          bin/rails db:schema:load
+          bin/rails db:migrate
       - name: Run tests
         env:
           RAILS_ENV: test
