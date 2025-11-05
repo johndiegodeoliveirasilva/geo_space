@@ -53,7 +53,7 @@ group :development, :test do
   gem "rspec-rails", "~> 8.0", ">= 8.0.2"
   gem "rswag-api", "~> 2.16"
   gem "rswag-ui", "~> 2.16"
-  gem "rswag-specs", "~> 2.16"
+  gem "rswag-specs", "~> 2.17"
 end
 
 group :test do
