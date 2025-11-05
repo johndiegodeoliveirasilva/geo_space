@@ -51,7 +51,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "shoulda-matchers", "~> 6.5"
   gem "rspec-rails", "~> 8.0", ">= 8.0.2"
-  gem "rswag-api", "~> 2.16"
+  gem "rswag-api", "~> 2.17"
   gem "rswag-ui", "~> 2.16"
   gem "rswag-specs", "~> 2.16"
 end
